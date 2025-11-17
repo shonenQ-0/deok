@@ -1,0 +1,20 @@
+package com.deokhugam.domain.user.dto.response;
+
+import lombok.Builder;
+
+import java.math.BigDecimal;
+
+@Builder
+public record PowerUserDto(
+    String userId,
+    String nickname,
+    String period,
+    String createdAt,
+    Integer rank,
+    BigDecimal score,
+    double reviewScoreSum,
+    Integer likeCount,
+    Integer commentCount
+) {
+
+}
